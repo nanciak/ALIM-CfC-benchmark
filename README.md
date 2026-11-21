@@ -1,6 +1,6 @@
 # ALIM-CfC: Adaptive Lagrange-Integral Memory for Closed-form Continuous-time Neural Networks
 
-**Research code and reproducible experiments — work in progress**
+**Research code and reproducible experiments**
 
 ALIM-CfC is a research architecture that augments a closed-form continuous-time recurrent model with an **adaptive, time-dependent integral memory state**. The goal is to investigate whether explicit memory integration helps sequence learning when observations are sparse, time intervals vary, or useful information must persist across many steps.
 
