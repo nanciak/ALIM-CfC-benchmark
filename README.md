@@ -417,48 +417,12 @@ the corresponding experimental implementations.
 
 ---
 
-## Research Documents
-
-The project includes two complementary research documents:
-
-- **Full Master's Thesis:** Mathematical development,
-  comprehensive experimental evaluation, architectural
-  attribution, and mechanistic analysis.
-
-- **Research Manuscript:** Publication-oriented presentation
-  of the principal mathematical and empirical contributions.
-
-Document links will be activated when the files are released.
-
----
-
-## Citation
-
-If you use ALIM-CfC in your research, please cite the
-associated master's thesis or research manuscript.
-
-```bibtex
-@mastersthesis{akoum2026alimcfc,
-  author = {Akoum, Nancy},
-  title  = {ALIM-CfC: Adaptive Analytical Memory Integration
-            for Closed-Form Continuous-Time Neural Networks:
-            Mathematical Foundations, Temporal Consistency,
-            and Cross-Domain Validation},
-  school = {Lebanese American University},
-  year   = {2026}
-}
-```
-
-Publication metadata will be updated upon formal publication.
-
----
 
 ## License
 
 The repository license will be specified upon release.
 
 ---
-
 ## Acknowledgments
 
 This research was conducted at the Lebanese American
