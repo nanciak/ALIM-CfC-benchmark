@@ -1,5 +1,12 @@
-"""ALIM model classes extracted from the original walker2d notebook.
-Benchmark-specific numerical branches and parameter names retained.
+"""ALIM-CfC for Walker2D physical state prediction.
+
+Historical benchmark implementation (17-dimensional observations).
+The adaptive model encodes both endpoints with the shared backbone,
+computes bounded forcing and positive contextual decay, integrates memory
+using FOH, and conditions candidate interpolation on the integrated state.
+Its gated residual readout combines the hidden and analytical states.
+The LIM classes are retained as the fixed-rate base implementation.
+Parameter names, numerical branches and forward computations are preserved.
 """
 import torch
 from torch import nn
@@ -82,6 +89,7 @@ class LIMCfCWalker(nn.Module):
         return torch.stack(out,dim=1)
 
 class ALIMCfCWalker(LIMCfCWalker):
+    """Adaptive analytical memory with gated residual next-state prediction."""
     def __init__(self):
         super().__init__()
         hidden = self.hidden_head.in_features
