@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the associated manuscript."
+title: "ALIM-CfC: Adaptive Analytical Memory for Closed-Form Continuous-Time Neural Networks"
+authors:
+  - family-names: Akoum
+    given-names: Nancy
+    affiliation: Lebanese American University
+version: "0.1.0"

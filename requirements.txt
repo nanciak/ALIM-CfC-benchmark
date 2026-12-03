@@ -1,0 +1,10 @@
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+ncps>=0.0.7
+wfdb>=4.1
+nbformat
+pytest
