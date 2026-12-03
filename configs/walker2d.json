@@ -1,1 +1,24 @@
-
+{
+  "hidden": 64,
+  "backbone": 256,
+  "backbone_layers": 2,
+  "dropout": 0.1,
+  "lr": 0.005,
+  "batch_size": 256,
+  "weight_decay": 1e-06,
+  "epochs": 50,
+  "patience": 15,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "input_dim": 17,
+  "sequence_length": 64,
+  "stride": 16,
+  "retention": 0.9,
+  "split_seed": 125487,
+  "observation_seed": 891374
+}

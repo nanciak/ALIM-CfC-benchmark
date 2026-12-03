@@ -1,0 +1,56 @@
+{
+  "dataset": "NASA_CMAPSS_FD001",
+  "split_seed": 20261119,
+  "retention_seed": 90731,
+  "train_fraction": 0.8,
+  "window_length": 50,
+  "window_stride": 5,
+  "retention": 0.9,
+  "rul_cap": 125.0,
+  "cycle_scale": 10.0,
+  "hidden": 64,
+  "backbone_width": 256,
+  "backbone_layers": 2,
+  "backbone_dropout": 0.1,
+  "max_epochs": 50,
+  "patience": 12,
+  "min_delta_rmse": 0.02,
+  "gradient_clip": 1.0,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "model_hparams": {
+    "ALIM_CfC": {
+      "lr": 0.001,
+      "decay": 0.97,
+      "weight_decay": 1e-05,
+      "batch": 64,
+      "micro": 16
+    },
+    "CfC": {
+      "lr": 0.001,
+      "decay": 0.97,
+      "weight_decay": 1e-05,
+      "batch": 64,
+      "micro": 16
+    },
+    "LTC": {
+      "lr": 0.0003,
+      "decay": 0.97,
+      "weight_decay": 1e-05,
+      "batch": 32,
+      "micro": 8
+    },
+    "LSTM": {
+      "lr": 0.001,
+      "decay": 0.97,
+      "weight_decay": 1e-05,
+      "batch": 64,
+      "micro": 32
+    }
+  }
+}
