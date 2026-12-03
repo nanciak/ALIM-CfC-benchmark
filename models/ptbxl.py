@@ -1,5 +1,11 @@
-"""ALIM model classes extracted from the original ptbxl notebook.
-Benchmark-specific numerical branches and parameter names retained.
+"""ALIM-CfC for PTB-XL multi-label ECG classification.
+
+Historical benchmark implementation: a four-layer CNN encodes 12-lead
+ECGs into temporal tokens; ALIMCore integrates bounded endpoint forcing
+with context-dependent decay and conditions recurrent interpolation on
+the resulting analytical memory. The gated readout returns five logits,
+one per diagnostic superclass, before any sigmoid activation.
+Parameter names, numerical branches and forward computations are preserved.
 """
 import torch
 from torch import nn
@@ -44,6 +50,7 @@ class LIMCell(nn.Module):
   self.log_rate=nn.Parameter(torch.zeros(h))
 
 class ALIMCore(nn.Module):
+ """Adaptive FOH recurrence and memory-conditioned diagnostic logits."""
  def __init__(self):
   super().__init__();h=CFG['hidden'];d=CFG['cnn_dim'];c=len(classes)
   self.cell=LIMCell(d,h);self.initial_hidden=nn.Parameter(torch.zeros(1,h))
