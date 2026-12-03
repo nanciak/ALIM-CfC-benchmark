@@ -1,5 +1,12 @@
-"""ALIM model classes extracted from the original nasa_fd001 notebook.
-Benchmark-specific numerical branches and parameter names retained.
+"""ALIM-CfC for NASA C-MAPSS FD001 remaining useful life estimation.
+
+Historical benchmark implementation with masked observation windows.
+The adaptive model uses shared endpoint encoding, bounded latent forcing,
+context-dependent positive decay, exact conditional FOH propagation,
+memory-conditioned candidate interpolation, and a gated bounded readout.
+The output is a normalized RUL prediction; target scaling is handled by
+the experimental pipeline. LIMCell is the original fixed-rate base.
+Parameter names, numerical branches and forward computations are preserved.
 """
 import torch
 from torch import nn
